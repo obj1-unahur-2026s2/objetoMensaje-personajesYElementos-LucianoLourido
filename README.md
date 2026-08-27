@@ -92,11 +92,11 @@ Luisa arranca con el personaje `mario` y puede cambiar de personaje las veces qu
 #### **Métodos**
 - cambiarJugador
 - aparece
-- encontrar
+- encontrar %%
 - cambiarDeArma
 - estaFeliz
-- nivelDeDefesa
+- nivelDeDefesa %%
 - recibirTrabajo
-- altura
-- recibirAtaque
-- estaViva
+- altura %%
+- recibirAtaque %%
+- estaViva %%
